@@ -1,0 +1,27 @@
+{
+ "v": "20261212T0925Z",
+ "built": "2026-12-12T09:25:46.572Z",
+ "count": 16286,
+ "newestEpoch": "2026-12-12T06:08:45.376800",
+ "bytes": 2712641,
+ "sources": {
+  "previous": 16284,
+  "celestrak": {
+   "visual": 156,
+   "stations": 17,
+   "active": 16963,
+   "last-30-days": 182
+  },
+  "qsmag": 4166,
+  "satcat": 35727
+ },
+ "counts": {
+  "kept": 16286,
+  "stale": 4,
+  "faint": 292,
+  "decaying": 0,
+  "geo": 583,
+  "docked": 15
+ },
+ "note": "Elements: CelesTrak (and Space-Track if configured). Intrinsic magnitudes: M. McCants qs.mag; constellation values from Mallama et al. 2025."
+}
